@@ -1,0 +1,1210 @@
+a,b,sector_a,sector_b,partial_corr,same_sector
+GOOG,GOOGL,Communication Services,Communication Services,0.6036185386154207,True
+FOX,FOXA,Communication Services,Communication Services,0.5956679459317368,True
+NWS,NWSA,Communication Services,Communication Services,0.5748629870136863,True
+DOW,LYB,Materials,Materials,0.464829001174703,True
+MLM,VMC,Materials,Materials,0.4471373292102964,True
+DAL,UAL,Industrials,Industrials,0.42563179981417365,True
+RSG,WM,Industrials,Industrials,0.416135206857269,True
+NUE,STLD,Materials,Materials,0.4155610298887481,True
+MA,V,Financials,Financials,0.40979807913287736,True
+HLT,MAR,Consumer Discretionary,Consumer Discretionary,0.3954380500219223,True
+HD,LOW,Consumer Discretionary,Consumer Discretionary,0.3875313800012506,True
+EXR,PSA,Real Estate,Real Estate,0.3868646232539946,True
+EQT,EXE,Energy,Energy,0.3739792444651986,True
+ADP,PAYX,Industrials,Industrials,0.362370783641473,True
+STX,WDC,Information Technology,Information Technology,0.3621606672210806,True
+MCO,SPGI,Financials,Financials,0.3617254342891482,True
+AZO,ORLY,Consumer Discretionary,Consumer Discretionary,0.3544194258414181,True
+KMI,WMB,Energy,Energy,0.34308072782590315,True
+VTR,WELL,Real Estate,Real Estate,0.3429613211661952,True
+MPC,VLO,Energy,Energy,0.3411950707895335,True
+CDNS,SNPS,Information Technology,Information Technology,0.3368280112103049,True
+LVS,WYNN,Consumer Discretionary,Consumer Discretionary,0.32504021680297907,True
+CPT,MAA,Real Estate,Real Estate,0.3238231805590657,True
+COF,SYF,Financials,Financials,0.32135548732565444,True
+AMT,CCI,Real Estate,Real Estate,0.31499184212400816,True
+CCL,NCLH,Consumer Discretionary,Consumer Discretionary,0.3133178754676477,True
+EME,FIX,Industrials,Industrials,0.3103122045632097,True
+FRT,REG,Real Estate,Real Estate,0.30541348752170305,True
+DHI,LEN,Consumer Discretionary,Consumer Discretionary,0.30339983061102577,True
+T,VZ,Communication Services,Communication Services,0.29568141348619525,True
+EIX,PCG,Utilities,Utilities,0.2941172358327432,True
+DHI,PHM,Consumer Discretionary,Consumer Discretionary,0.2892328795807427,True
+GS,MS,Financials,Financials,0.2800844540145988,True
+COR,MCK,Health Care,Health Care,0.2781816736817256,True
+BNY,STT,Financials,Financials,0.27758768833983855,True
+MET,PRU,Financials,Financials,0.2753729439871747,True
+HAL,SLB,Energy,Energy,0.27423319619422437,True
+CCL,RCL,Consumer Discretionary,Consumer Discretionary,0.2726324377234916,True
+DLR,EQIX,Real Estate,Real Estate,0.2724990771528407,True
+DHR,TMO,Health Care,Health Care,0.2707025535979208,True
+NRG,VST,Utilities,Utilities,0.2682312696574971,True
+AMT,SBAC,Real Estate,Real Estate,0.26753868164737776,True
+AMAT,KLAC,Information Technology,Information Technology,0.2654165513586502,True
+HCA,UHS,Health Care,Health Care,0.2643391278982053,True
+FLEX,JBL,Information Technology,Information Technology,0.2630288413051942,True
+CEG,VST,Utilities,Utilities,0.2622214742080042,True
+PSX,VLO,Energy,Energy,0.26147128056600666,True
+AMAT,LRCX,Information Technology,Information Technology,0.2603145084398431,True
+ACN,CTSH,Information Technology,Information Technology,0.2556352685433685,True
+ACGL,EG,Financials,Financials,0.2533558788292056,True
+COHR,LITE,Information Technology,Information Technology,0.2512513404568854,True
+ADM,BG,Consumer Staples,Consumer Staples,0.24952235833415373,True
+CCI,SBAC,Real Estate,Real Estate,0.24724036007425162,True
+ESS,VMRK,Real Estate,Real Estate,0.2471673286310619,True
+KLAC,LRCX,Information Technology,Information Technology,0.24387138079494702,True
+LEN,PHM,Consumer Discretionary,Consumer Discretionary,0.24286449664478688,True
+MPC,PSX,Energy,Energy,0.24099463881789546,True
+AJG,BRO,Financials,Financials,0.23800786961797268,True
+CSX,NSC,Industrials,Industrials,0.23607809527905846,True
+A,WAT,Health Care,Health Care,0.23468224610055993,True
+FRT,KIM,Real Estate,Real Estate,0.23254649038969538,True
+CRWD,PANW,Information Technology,Information Technology,0.23153512523385267,True
+ADI,TXN,Information Technology,Information Technology,0.23126880762513571,True
+CHTR,CMCSA,Communication Services,Communication Services,0.22995106617759614,True
+UDR,VMRK,Real Estate,Real Estate,0.2271633819545774,True
+CVX,XOM,Energy,Energy,0.2245287118547334,True
+OKE,TRGP,Energy,Energy,0.22443847373367223,True
+CNC,ELV,Health Care,Health Care,0.2225731546826931,True
+AMP,RJF,Financials,Financials,0.22004371654490787,True
+AJG,MRSH,Financials,Financials,0.2197807958711831,True
+NSC,UNP,Industrials,Industrials,0.21805393024466066,True
+BAC,WFC,Financials,Financials,0.2151385598861975,True
+CRM,NOW,Information Technology,Information Technology,0.2109471387824241,True
+KIM,REG,Real Estate,Real Estate,0.20933808294660755,True
+CRL,IQV,Health Care,Health Care,0.20342985965069954,True
+NCLH,RCL,Consumer Discretionary,Consumer Discretionary,0.20328773414549223,True
+A,MTD,Health Care,Health Care,0.2015807510149888,True
+ESS,UDR,Real Estate,Real Estate,0.2010204260192384,True
+CL,PG,Consumer Staples,Consumer Staples,0.2008455631474124,True
+CF,MOS,Materials,Materials,0.20009420145134982,True
+ALL,PGR,Financials,Financials,0.19941000385449661,True
+APO,KKR,Financials,Financials,0.1993965764001234,True
+DGX,LH,Health Care,Health Care,0.19713960623908786,True
+GIS,KHC,Consumer Staples,Consumer Staples,0.19706061873806327,True
+ARES,KKR,Financials,Financials,0.19627103199924942,True
+CB,TRV,Financials,Financials,0.1948540806973666,True
+ADI,MCHP,Information Technology,Information Technology,0.19313944775709316,True
+CHD,PG,Consumer Staples,Consumer Staples,0.19061203642786936,True
+AON,MRSH,Financials,Financials,0.18949343888212516,True
+MCHP,NXPI,Information Technology,Information Technology,0.18827361310293142,True
+BRO,MRSH,Financials,Financials,0.18826422453971514,True
+CPT,UDR,Real Estate,Real Estate,0.18696136648937892,True
+COIN,HOOD,Financials,Financials,0.1860533618191797,True
+NVR,PHM,Consumer Discretionary,Consumer Discretionary,0.1838240669542076,True
+NXPI,ON,Information Technology,Information Technology,0.18378284113909443,True
+LHX,NOC,Industrials,Industrials,0.1813285743960765,True
+DELL,HPE,Information Technology,Information Technology,0.1796612645036772,True
+CIEN,LITE,Information Technology,Information Technology,0.17919367348036053,True
+MU,WDC,Information Technology,Information Technology,0.17867832515488324,True
+F,GM,Consumer Discretionary,Consumer Discretionary,0.17843495467246287,True
+ELV,UNH,Health Care,Health Care,0.1756032756892873,True
+MCHP,TXN,Information Technology,Information Technology,0.17442046408653472,True
+BKR,HAL,Energy,Energy,0.17405708807882636,True
+CFG,KEY,Financials,Financials,0.1739512738596714,True
+MAA,UDR,Real Estate,Real Estate,0.1730510151059607,True
+DVN,FANG,Energy,Energy,0.17297366278279583,True
+ROST,TJX,Consumer Discretionary,Consumer Discretionary,0.17195547949276635,True
+FIX,PWR,Industrials,Industrials,0.1700175101415606,True
+CAH,MCK,Health Care,Health Care,0.16998703193084488,True
+KO,PEP,Consumer Staples,Consumer Staples,0.16956922091827265,True
+BKR,SLB,Energy,Energy,0.16939003690107246,True
+HIG,TRV,Financials,Financials,0.1693029787649084,True
+LMT,NOC,Industrials,Industrials,0.1684539938669202,True
+MTB,RF,Financials,Financials,0.1658839964734358,True
+LHX,LMT,Industrials,Industrials,0.16564115849187042,True
+KMI,OKE,Energy,Energy,0.16547405539531204,True
+IP,PKG,Materials,Materials,0.16518525598843836,True
+CAT,CMI,Industrials,Industrials,0.1647451166157879,True
+DHI,NVR,Consumer Discretionary,Consumer Discretionary,0.16430248046553106,True
+GIS,SJM,Consumer Staples,Consumer Staples,0.16408826753512204,True
+BX,KKR,Financials,Financials,0.1637610307612,True
+COP,EOG,Energy,Energy,0.16333400611797666,True
+JBHT,ODFL,Industrials,Industrials,0.16276607479203342,True
+FITB,HBAN,Financials,Financials,0.16029725835889727,True
+HUM,UNH,Health Care,Health Care,0.15990408497537084,True
+AJG,AON,Financials,Financials,0.15585213865053932,True
+ETN,VRT,Industrials,Industrials,0.15341675113968561,True
+FITB,RF,Financials,Financials,0.15311433680373465,True
+O,VICI,Real Estate,Real Estate,0.15309422655851093,True
+DELL,NTAP,Information Technology,Information Technology,0.1528723530144226,True
+BAC,C,Financials,Financials,0.15078155013007322,True
+APO,ARES,Financials,Financials,0.15054286938891814,True
+ETN,TT,Industrials,Industrials,0.14994199668354924,True
+ETN,HUBB,Industrials,Industrials,0.14956901898898672,True
+BAC,JPM,Financials,Financials,0.14882859771479326,True
+ARE,DOC,Real Estate,Real Estate,0.1483395441494359,True
+CMS,DTE,Utilities,Utilities,0.14713982541838191,True
+RJF,SCHW,Financials,Financials,0.14570388596380052,True
+LRCX,MU,Information Technology,Information Technology,0.1452269188413725,True
+FAST,GWW,Industrials,Industrials,0.14477121658822736,True
+A,TMO,Health Care,Health Care,0.14240119408589016,True
+HBAN,KEY,Financials,Financials,0.1407776438140425,True
+MCHP,ON,Information Technology,Information Technology,0.14004804255167896,True
+CAH,COR,Health Care,Health Care,0.13893460655853213,True
+EME,PWR,Industrials,Industrials,0.1384103116299991,True
+DVN,OXY,Energy,Energy,0.13823733044358155,True
+LEN,NVR,Consumer Discretionary,Consumer Discretionary,0.13777670896142902,True
+TRGP,WMB,Energy,Energy,0.1375585914803164,True
+KMB,PG,Consumer Staples,Consumer Staples,0.13717490069841123,True
+CL,KO,Consumer Staples,Consumer Staples,0.13622317033832504,True
+NOC,RTX,Industrials,Industrials,0.1362050996691877,True
+CB,HIG,Financials,Financials,0.13552548867805786,True
+GD,LMT,Industrials,Industrials,0.13510731642140175,True
+APA,DVN,Energy,Energy,0.13477792807706102,True
+APH,TEL,Information Technology,Information Technology,0.13468311665027954,True
+JPM,WFC,Financials,Financials,0.13425883127888535,True
+CHD,CL,Consumer Staples,Consumer Staples,0.13424958280562765,True
+APA,OXY,Energy,Energy,0.13375598978468484,True
+HIG,L,Financials,Financials,0.13270942294986365,True
+NTAP,P,Information Technology,Information Technology,0.13166267220252312,True
+PFG,PRU,Financials,Financials,0.1303793288792028,True
+CRWD,DDOG,Information Technology,Information Technology,0.12944689662030492,True
+IQV,TMO,Health Care,Health Care,0.12927571961647835,True
+KEY,TFC,Financials,Financials,0.12911966909202946,True
+AEE,EXC,Utilities,Utilities,0.12902578590364255,True
+RL,TPR,Consumer Discretionary,Consumer Discretionary,0.12900655287602997,True
+MET,PFG,Financials,Financials,0.12899092364242554,True
+CRWD,OKTA,Information Technology,Information Technology,0.12878060558941798,True
+DUK,SO,Utilities,Utilities,0.1285436023573825,True
+CINF,L,Financials,Financials,0.1282898128482569,True
+ANET,AVGO,Information Technology,Information Technology,0.12696351803193096,True
+FTNT,PANW,Information Technology,Information Technology,0.1259239751952483,True
+CL,KMB,Consumer Staples,Consumer Staples,0.12526476865750236,True
+APA,FANG,Energy,Energy,0.12487279373925245,True
+EOG,FANG,Energy,Energy,0.1243277171437098,True
+INTU,WDAY,Information Technology,Information Technology,0.12361004587463156,True
+NOW,WDAY,Information Technology,Information Technology,0.12319169608971266,True
+ACGL,CB,Financials,Financials,0.12173577999604102,True
+RVTY,TMO,Health Care,Health Care,0.12145600923864044,True
+COP,FANG,Energy,Energy,0.12132257317020324,True
+COP,CVX,Energy,Energy,0.12099957073440135,True
+TFC,USB,Financials,Financials,0.12043493375044369,True
+KMI,TRGP,Energy,Energy,0.12041964854042528,True
+ETN,JCI,Industrials,Industrials,0.12014597028091191,True
+D,ES,Utilities,Utilities,0.11962278256297197,True
+COP,XOM,Energy,Energy,0.11836785345750746,True
+FITB,KEY,Financials,Financials,0.11833422997542,True
+CMS,WEC,Utilities,Utilities,0.11796305477374762,True
+CARR,LII,Industrials,Industrials,0.11763184674204019,True
+CBOE,CME,Financials,Financials,0.11684266815930423,True
+BKNG,EXPE,Consumer Discretionary,Consumer Discretionary,0.11679524083666616,True
+GIS,MDLZ,Consumer Staples,Consumer Staples,0.11650744408076782,True
+MAA,VMRK,Real Estate,Real Estate,0.11636787966834514,True
+DVN,EOG,Energy,Energy,0.11630794647833036,True
+CB,WRB,Financials,Financials,0.11549898345598011,True
+COST,WMT,Consumer Staples,Consumer Staples,0.11469424023689215,True
+DUK,ED,Utilities,Utilities,0.11451748772915213,True
+MO,PM,Consumer Staples,Consumer Staples,0.11432832402854667,True
+AEE,LNT,Utilities,Utilities,0.1141811123450317,True
+HBAN,TFC,Financials,Financials,0.11412673486636359,True
+AIG,HIG,Financials,Financials,0.11407937221186536,True
+AWK,ED,Utilities,Utilities,0.11392174872907644,True
+CFG,FITB,Financials,Financials,0.11384364972687552,True
+DG,DLTR,Consumer Staples,Consumer Staples,0.1136320671408044,True
+GD,LHX,Industrials,Industrials,0.11293198249690252,True
+ETR,PEG,Utilities,Utilities,0.11272334500155749,True
+AEE,WEC,Utilities,Utilities,0.11247748606698496,True
+KO,MDLZ,Consumer Staples,Consumer Staples,0.11247376246271956,True
+ETR,NI,Utilities,Utilities,0.11241769681041297,True
+FITB,PNC,Financials,Financials,0.11174434374533693,True
+CPT,ESS,Real Estate,Real Estate,0.11152838898619305,True
+FE,PPL,Utilities,Utilities,0.11105514133584687,True
+GIS,PEP,Consumer Staples,Consumer Staples,0.1104383567338789,True
+GD,NOC,Industrials,Industrials,0.10856646261699898,True
+ADI,NXPI,Information Technology,Information Technology,0.10845144168298569,True
+NXPI,QCOM,Information Technology,Information Technology,0.10825627357079311,True
+HIG,WRB,Financials,Financials,0.10799232860339987,True
+L,WRB,Financials,Financials,0.1079601024621459,True
+CFG,RF,Financials,Financials,0.10791496199866216,True
+CIEN,COHR,Information Technology,Information Technology,0.10744878908969788,True
+FITB,USB,Financials,Financials,0.10708022904576216,True
+AJG,WTW,Financials,Financials,0.10666040832656001,True
+FDS,VRSK,Financials,Industrials,0.10645547219809513,False
+AIG,CB,Financials,Financials,0.1054961065155706,True
+CRM,WDAY,Information Technology,Information Technology,0.10547961678154666,True
+FLEX,GLW,Information Technology,Information Technology,0.10506914908032759,True
+ETN,FIX,Industrials,Industrials,0.10426102566705714,True
+ETN,PWR,Industrials,Industrials,0.10411919948815354,True
+CFG,HBAN,Financials,Financials,0.10359145030962344,True
+C,MS,Financials,Financials,0.10341415183573867,True
+ADI,ON,Information Technology,Information Technology,0.10309614360580291,True
+CB,L,Financials,Financials,0.1023377479071163,True
+AMAT,TER,Information Technology,Information Technology,0.10219310210366055,True
+MDLZ,PEP,Consumer Staples,Consumer Staples,0.10203992997122696,True
+GD,HII,Industrials,Industrials,0.10170023759869663,True
+COP,DVN,Energy,Energy,0.10142602530407288,True
+CFG,TFC,Financials,Financials,0.10101353730699297,True
+AXP,COF,Financials,Financials,0.10096035436730592,True
+BNY,NTRS,Financials,Financials,0.10070118586959295,True
+CFG,PNC,Financials,Financials,0.1005813410237993,True
+FITB,TFC,Financials,Financials,0.10052371984669325,True
+CIEN,GLW,Information Technology,Information Technology,0.09958289745806097,True
+ADBE,CRM,Information Technology,Information Technology,0.09929203625918387,True
+NI,PEG,Utilities,Utilities,0.09846714526789756,True
+OKE,WMB,Energy,Energy,0.09818900559207543,True
+EOG,OXY,Energy,Energy,0.09807283884154293,True
+KEYS,TER,Information Technology,Information Technology,0.0980336039152004,True
+AVGO,MRVL,Information Technology,Information Technology,0.09694503498881578,True
+CLX,KMB,Consumer Staples,Consumer Staples,0.09685153623256412,True
+CPT,VMRK,Real Estate,Real Estate,0.09677951293630392,True
+LRCX,TER,Information Technology,Information Technology,0.09668531804709161,True
+MCD,YUM,Consumer Discretionary,Consumer Discretionary,0.09655553951138378,True
+QCOM,SWKS,Information Technology,Information Technology,0.09638871931068511,True
+APA,EOG,Energy,Energy,0.09638398833379261,True
+LNT,XEL,Utilities,Utilities,0.09609691836664595,True
+ATO,ED,Utilities,Utilities,0.09598344905592392,True
+ED,WEC,Utilities,Utilities,0.09535177863657131,True
+HBAN,RF,Financials,Financials,0.09447720990026189,True
+ALL,HIG,Financials,Financials,0.09443560134573847,True
+DAL,LUV,Industrials,Industrials,0.0942146986521776,True
+RVTY,WAT,Health Care,Health Care,0.09353184099797153,True
+COP,OXY,Energy,Energy,0.09323150756911189,True
+CMS,ED,Utilities,Utilities,0.09316232784014715,True
+EXC,FE,Utilities,Utilities,0.09267356512933701,True
+APA,COP,Energy,Energy,0.09237465400404124,True
+MPWR,ON,Information Technology,Information Technology,0.09232743749464735,True
+CSX,UNP,Industrials,Industrials,0.09231140368363697,True
+C,JPM,Financials,Financials,0.09210590228385258,True
+ETN,PH,Industrials,Industrials,0.09204424395096267,True
+LNT,WEC,Utilities,Utilities,0.0919761058495288,True
+CFG,MTB,Financials,Financials,0.09152305678351304,True
+EOG,XOM,Energy,Energy,0.09108162907027845,True
+MGM,WYNN,Consumer Discretionary,Consumer Discretionary,0.09075524674830485,True
+AMD,MRVL,Information Technology,Information Technology,0.0906138321538541,True
+PNC,USB,Financials,Financials,0.09046663713804486,True
+AMD,NVDA,Information Technology,Information Technology,0.09018591872938916,True
+NXPI,TXN,Information Technology,Information Technology,0.08989390607141091,True
+TRV,WRB,Financials,Financials,0.08989184338870083,True
+FIX,VRT,Industrials,Industrials,0.0897745242390737,True
+APA,HAL,Energy,Energy,0.08953935088673316,True
+PNC,RF,Financials,Financials,0.08942333434549839,True
+GIS,MKC,Consumer Staples,Consumer Staples,0.08870530913491662,True
+HPE,NTAP,Information Technology,Information Technology,0.08818232751023158,True
+INVH,VMRK,Real Estate,Real Estate,0.08771370278688086,True
+NTRS,STT,Financials,Financials,0.08758306947626623,True
+AVGO,NVDA,Information Technology,Information Technology,0.08750425064474775,True
+GS,JPM,Financials,Financials,0.08671098270022823,True
+EME,ETN,Industrials,Industrials,0.08629127796066921,True
+INVH,UDR,Real Estate,Real Estate,0.08601931173329488,True
+MPWR,NVDA,Information Technology,Information Technology,0.08577962062821275,True
+AON,WTW,Financials,Financials,0.08577056457039667,True
+KHC,MDLZ,Consumer Staples,Consumer Staples,0.08525340597364302,True
+AEP,SO,Utilities,Utilities,0.08498975900979348,True
+CNP,NI,Utilities,Utilities,0.0848180520048031,True
+GLW,TER,Information Technology,Information Technology,0.08479375942043882,True
+ATO,NI,Utilities,Utilities,0.08476670541501968,True
+AFL,MET,Financials,Financials,0.08406472804988921,True
+DASH,UBER,Consumer Discretionary,Industrials,0.08392394618185545,False
+COHR,GLW,Information Technology,Information Technology,0.08382043232689917,True
+EIX,SRE,Utilities,Utilities,0.08366404435635741,True
+GLW,LITE,Information Technology,Information Technology,0.08359403399971277,True
+AFL,HIG,Financials,Financials,0.0834539843603075,True
+ARES,BX,Financials,Financials,0.083418044016567,True
+EXC,PPL,Utilities,Utilities,0.08328360705142658,True
+IR,PH,Industrials,Industrials,0.08298976415381246,True
+KDP,PEP,Consumer Staples,Consumer Staples,0.0829074158330437,True
+HSY,MDLZ,Consumer Staples,Consumer Staples,0.08290714769350774,True
+AON,BRO,Financials,Financials,0.08285853475199746,True
+D,SO,Utilities,Utilities,0.08271996632311385,True
+CVX,EOG,Energy,Energy,0.08268956429816768,True
+CMS,LNT,Utilities,Utilities,0.08260695171332806,True
+ACGL,L,Financials,Financials,0.08250773745114767,True
+KLAC,MPWR,Information Technology,Information Technology,0.08244819760275308,True
+CME,ICE,Financials,Financials,0.08241906294808814,True
+COHR,MRVL,Information Technology,Information Technology,0.08241066950489391,True
+KEY,RF,Financials,Financials,0.08233972623447867,True
+AWK,DUK,Utilities,Utilities,0.08227799577947775,True
+INTU,NOW,Information Technology,Information Technology,0.08218831470131219,True
+CFG,USB,Financials,Financials,0.08216767983830796,True
+AEE,PEG,Utilities,Utilities,0.08203698361227449,True
+AMD,LRCX,Information Technology,Information Technology,0.08190328212075763,True
+EVRG,PNW,Utilities,Utilities,0.08173688409502838,True
+ELV,HUM,Health Care,Health Care,0.08149885617428079,True
+BEN,IVZ,Financials,Financials,0.08123839687001543,True
+CI,ELV,Health Care,Health Care,0.08111140117277456,True
+O,PSA,Real Estate,Real Estate,0.08111049181132213,True
+KO,PG,Consumer Staples,Consumer Staples,0.08093660426951228,True
+DTE,LNT,Utilities,Utilities,0.08047525519998813,True
+CAT,ETN,Industrials,Industrials,0.08042211714181288,True
+CHD,CLX,Consumer Staples,Consumer Staples,0.07980445032137098,True
+ETN,APH,Industrials,Information Technology,0.07952124144031653,False
+C,GS,Financials,Financials,0.07947470800056186,True
+ADSK,INTU,Information Technology,Information Technology,0.0792551209931027,True
+CARR,TT,Industrials,Industrials,0.07911954516159124,True
+GIS,HSY,Consumer Staples,Consumer Staples,0.07905955466267296,True
+AEP,EXC,Utilities,Utilities,0.0782017027300972,True
+AFL,L,Financials,Financials,0.07777305660058662,True
+ADP,VRSK,Industrials,Industrials,0.07772676939874859,True
+FANG,OXY,Energy,Energy,0.07767544474965137,True
+CHRW,EXPD,Industrials,Industrials,0.07755248853652529,True
+KIM,SPG,Real Estate,Real Estate,0.07751842812849752,True
+C,WFC,Financials,Financials,0.0770585188560302,True
+HBAN,MTB,Financials,Financials,0.07658434522739548,True
+PHM,MAS,Consumer Discretionary,Industrials,0.07654426096822009,False
+CL,MDLZ,Consumer Staples,Consumer Staples,0.0764797478585761,True
+ACN,IT,Information Technology,Information Technology,0.07646524160623629,True
+A,DHR,Health Care,Health Care,0.07642147199524141,True
+CVX,OXY,Energy,Energy,0.07634679427717293,True
+KEY,USB,Financials,Financials,0.07633723678311541,True
+CINF,TRV,Financials,Financials,0.07614962385686438,True
+D,DUK,Utilities,Utilities,0.07584855665662907,True
+L,TRV,Financials,Financials,0.0757960594094138,True
+EVRG,PPL,Utilities,Utilities,0.07530569537184958,True
+HSY,PEP,Consumer Staples,Consumer Staples,0.07518727069976575,True
+ADI,MPWR,Information Technology,Information Technology,0.07499776047607683,True
+AEP,EVRG,Utilities,Utilities,0.07480428607270351,True
+JCI,TT,Industrials,Industrials,0.07474806684500591,True
+MTB,PNC,Financials,Financials,0.07472911603887646,True
+ACGL,HIG,Financials,Financials,0.07458679246285789,True
+ESS,MAA,Real Estate,Real Estate,0.07428712883046976,True
+DTE,EVRG,Utilities,Utilities,0.07428106882814825,True
+MTD,TMO,Health Care,Health Care,0.07405249260519356,True
+AMAT,MU,Information Technology,Information Technology,0.07381562204634375,True
+MAS,SWK,Industrials,Industrials,0.07335981838707836,True
+FITB,MTB,Financials,Financials,0.07220960230557841,True
+AEE,CMS,Utilities,Utilities,0.0718867520587746,True
+PEP,PG,Consumer Staples,Consumer Staples,0.07184349232433929,True
+EVRG,XEL,Utilities,Utilities,0.07180266666695306,True
+MRSH,WTW,Financials,Financials,0.07174954446944783,True
+BR,VRSK,Industrials,Industrials,0.07162559767419698,True
+KHC,PEP,Consumer Staples,Consumer Staples,0.07155177191596569,True
+ADBE,NOW,Information Technology,Information Technology,0.07153334362388743,True
+INVH,MAA,Real Estate,Real Estate,0.07116063729913934,True
+ETR,XEL,Utilities,Utilities,0.07084000270294309,True
+APH,LRCX,Information Technology,Information Technology,0.070463854971222,True
+O,REG,Real Estate,Real Estate,0.07039472153209798,True
+AMZN,MSFT,Consumer Discretionary,Information Technology,0.07038067963255142,False
+BAC,MS,Financials,Financials,0.07015755279504947,True
+AEE,XEL,Utilities,Utilities,0.07015066719272892,True
+FANG,HAL,Energy,Energy,0.06994513830130095,True
+PNC,TFC,Financials,Financials,0.0698329666616647,True
+NI,SRE,Utilities,Utilities,0.06967798422292715,True
+MTD,WAT,Health Care,Health Care,0.06962176676890731,True
+AME,ETN,Industrials,Industrials,0.06959128578912027,True
+ED,SO,Utilities,Utilities,0.06937150866321655,True
+AXP,SYF,Financials,Financials,0.06914096437783324,True
+CNP,PPL,Utilities,Utilities,0.06899018378744384,True
+OXY,XOM,Energy,Energy,0.06881124320323974,True
+A,RVTY,Health Care,Health Care,0.06847435743103904,True
+ANET,APH,Information Technology,Information Technology,0.06800625517733838,True
+HBAN,PNC,Financials,Financials,0.06797676897706546,True
+ON,TXN,Information Technology,Information Technology,0.06780724001412236,True
+KDP,KO,Consumer Staples,Consumer Staples,0.06771704413858658,True
+RF,USB,Financials,Financials,0.0676758457479096,True
+GIS,HRL,Consumer Staples,Consumer Staples,0.06757114063324283,True
+ATO,CNP,Utilities,Utilities,0.06731564611306223,True
+EVRG,LNT,Utilities,Utilities,0.06714201917531598,True
+PNW,SO,Utilities,Utilities,0.06707778787956571,True
+CHD,KMB,Consumer Staples,Consumer Staples,0.06689679400483407,True
+DOC,O,Real Estate,Real Estate,0.06686776767070675,True
+EOG,HAL,Energy,Energy,0.0664795198199461,True
+DDOG,NOW,Information Technology,Information Technology,0.06603321389539038,True
+ATO,WEC,Utilities,Utilities,0.0659855874534414,True
+AEP,DUK,Utilities,Utilities,0.06573738675493464,True
+AEE,CNP,Utilities,Utilities,0.06563378668801753,True
+DDOG,OKTA,Information Technology,Information Technology,0.06532225676661885,True
+ADBE,INTU,Information Technology,Information Technology,0.06495694387781477,True
+MDLZ,PG,Consumer Staples,Consumer Staples,0.06438261903311733,True
+LNT,NI,Utilities,Utilities,0.06433363240785564,True
+LUV,UAL,Industrials,Industrials,0.0641921174941139,True
+ETR,EVRG,Utilities,Utilities,0.06378726575050232,True
+DOC,VTR,Real Estate,Real Estate,0.06376890740985504,True
+MPWR,TER,Information Technology,Information Technology,0.06367562546450191,True
+FRT,SPG,Real Estate,Real Estate,0.06363686938372544,True
+COP,HAL,Energy,Energy,0.06336684217389238,True
+BAC,PNC,Financials,Financials,0.06333400194952468,True
+LRCX,WDC,Information Technology,Information Technology,0.06304161778278485,True
+LOW,MAS,Consumer Discretionary,Industrials,0.06274652493502397,False
+PEG,SRE,Utilities,Utilities,0.06259754853985278,True
+MRVL,NVDA,Information Technology,Information Technology,0.062402045275881786,True
+ANET,P,Information Technology,Information Technology,0.06233361726581487,True
+WEC,XEL,Utilities,Utilities,0.06231162439783396,True
+LNT,NEE,Utilities,Utilities,0.06203201041988596,True
+TER,WDC,Information Technology,Information Technology,0.061776334515582676,True
+DTE,WEC,Utilities,Utilities,0.06162095227674401,True
+LMT,RTX,Industrials,Industrials,0.06146844681083009,True
+CMS,DUK,Utilities,Utilities,0.06142759425437708,True
+ADSK,TYL,Information Technology,Information Technology,0.06120032343098955,True
+PSX,XOM,Energy,Energy,0.06106410668580752,True
+ALL,TRV,Financials,Financials,0.06090082587859575,True
+LNT,PNW,Utilities,Utilities,0.060864988931955244,True
+KHC,SJM,Consumer Staples,Consumer Staples,0.06084472065491866,True
+LRCX,MPWR,Information Technology,Information Technology,0.0608150228946193,True
+DUK,WEC,Utilities,Utilities,0.06072058055392506,True
+BF-B,STZ,Consumer Staples,Consumer Staples,0.06065743090272345,True
+SO,WEC,Utilities,Utilities,0.06060956437367998,True
+AEE,NI,Utilities,Utilities,0.060517008261334604,True
+HBAN,USB,Financials,Financials,0.05994552859449815,True
+CNP,DTE,Utilities,Utilities,0.059904036935421325,True
+CDNS,NVDA,Information Technology,Information Technology,0.05962129033877014,True
+ISRG,SYK,Health Care,Health Care,0.05927971873742605,True
+HAL,XOM,Energy,Energy,0.059259315157530086,True
+DUK,PNW,Utilities,Utilities,0.05924554714654703,True
+ED,EXC,Utilities,Utilities,0.05920149201346341,True
+AMP,SCHW,Financials,Financials,0.05914938892946567,True
+D,DTE,Utilities,Utilities,0.05910535728019028,True
+ESS,INVH,Real Estate,Real Estate,0.05891758767858779,True
+ETR,PNW,Utilities,Utilities,0.05868244670143501,True
+CRWD,FTNT,Information Technology,Information Technology,0.05868150742057046,True
+ARE,BXP,Real Estate,Real Estate,0.058616411690768824,True
+VRT,NVDA,Industrials,Information Technology,0.058551230633055576,False
+ACGL,AFL,Financials,Financials,0.05850105077653855,True
+DTE,DUK,Utilities,Utilities,0.05827686747495854,True
+CB,EG,Financials,Financials,0.058183357044454896,True
+MSCI,SPGI,Financials,Financials,0.05810655916802978,True
+BSX,SYK,Health Care,Health Care,0.05786141721921901,True
+AEE,PNW,Utilities,Utilities,0.057798776972347324,True
+ALL,L,Financials,Financials,0.05757102799247185,True
+MPWR,NXPI,Information Technology,Information Technology,0.057440694669355474,True
+DVN,TRGP,Energy,Energy,0.05669531578262762,True
+AMT,AWK,Real Estate,Utilities,0.0566333383919724,False
+FDS,SPGI,Financials,Financials,0.05662512351991144,True
+MRVL,TER,Information Technology,Information Technology,0.05647625731768098,True
+ADSK,NOW,Information Technology,Information Technology,0.05624879569945232,True
+FANG,XOM,Energy,Energy,0.05615339415784959,True
+AVGO,MPWR,Information Technology,Information Technology,0.056086042271977866,True
+FANG,TPL,Energy,Energy,0.055932557213494404,True
+DUK,EXC,Utilities,Utilities,0.05575301936812332,True
+EVRG,FE,Utilities,Utilities,0.05563681183579223,True
+CRWD,NOW,Information Technology,Information Technology,0.05557182061918586,True
+AEP,ES,Utilities,Utilities,0.05528474641715377,True
+AEP,CMS,Utilities,Utilities,0.05513464234563826,True
+MSFT,NOW,Information Technology,Information Technology,0.055101820067785946,True
+EME,VST,Industrials,Utilities,0.05507668442686599,False
+O,VTR,Real Estate,Real Estate,0.0550355815558568,True
+FANG,OKE,Energy,Energy,0.05496795389929935,True
+AEP,FE,Utilities,Utilities,0.0547807018373848,True
+DUK,XEL,Utilities,Utilities,0.054666418700457034,True
+AEP,WEC,Utilities,Utilities,0.05465975502765281,True
+KLAC,TER,Information Technology,Information Technology,0.054590446235909015,True
+DDOG,TWLO,Information Technology,Information Technology,0.05455899666847376,True
+ED,FE,Utilities,Utilities,0.05434248155565885,True
+AEE,ETR,Utilities,Utilities,0.05425911671151736,True
+CVX,PSX,Energy,Energy,0.053472922658974235,True
+SLB,XOM,Energy,Energy,0.05342110828213662,True
+ED,ES,Utilities,Utilities,0.05337096617501921,True
+AMD,MPWR,Information Technology,Information Technology,0.05327182225557862,True
+CMS,PEG,Utilities,Utilities,0.05311896480329913,True
+FLEX,KEYS,Information Technology,Information Technology,0.05308457487210255,True
+CMS,SO,Utilities,Utilities,0.05305356435857989,True
+APA,TRGP,Energy,Energy,0.05302645346601042,True
+ATO,LNT,Utilities,Utilities,0.05296806916857679,True
+ADI,TER,Information Technology,Information Technology,0.05295503698136453,True
+DLR,IRM,Real Estate,Real Estate,0.0525831425380636,True
+CVX,HAL,Energy,Energy,0.052544698352756436,True
+AEE,EVRG,Utilities,Utilities,0.05250104087448594,True
+DUK,PPL,Utilities,Utilities,0.052456272455166854,True
+MAS,SHW,Industrials,Materials,0.05239390727115804,False
+EXC,SO,Utilities,Utilities,0.052055808428044074,True
+ADBE,ADSK,Information Technology,Information Technology,0.0520389430972086,True
+GE,HWM,Industrials,Industrials,0.05192445711996907,True
+DTE,NI,Utilities,Utilities,0.051912216788816766,True
+ADP,BR,Industrials,Industrials,0.05186109204205463,True
+DVN,HAL,Energy,Energy,0.05182664279967832,True
+FIX,FLEX,Industrials,Information Technology,0.05173313082665201,False
+ATO,PNW,Utilities,Utilities,0.051681706528868304,True
+DUK,LNT,Utilities,Utilities,0.05160824819169168,True
+EVRG,NI,Utilities,Utilities,0.051539969528888195,True
+CRM,INTU,Information Technology,Information Technology,0.051423037933293995,True
+AEP,LNT,Utilities,Utilities,0.051336364701594785,True
+GOOG,AMZN,Communication Services,Consumer Discretionary,0.05128483713668062,False
+ATO,SO,Utilities,Utilities,0.05120089165429485,True
+LOW,PHM,Consumer Discretionary,Consumer Discretionary,0.05092409872679937,True
+CVX,DVN,Energy,Energy,0.05090287238322476,True
+DVN,XOM,Energy,Energy,0.05075916305164047,True
+AEE,ATO,Utilities,Utilities,0.05075773058412699,True
+EQT,KMI,Energy,Energy,0.0505006721202374,True
+CMI,ETN,Industrials,Industrials,0.05039829163494174,True
+MU,STX,Information Technology,Information Technology,0.05006168882971946,True
+COP,PSX,Energy,Energy,0.05001689617278862,True
+AEE,DTE,Utilities,Utilities,0.04997874203017352,True
+AWK,CMS,Utilities,Utilities,0.04976506276374718,True
+BRK-B,L,Financials,Financials,0.04976204298001892,True
+PGR,WRB,Financials,Financials,0.04972740635568544,True
+GIS,KMB,Consumer Staples,Consumer Staples,0.04967755434316591,True
+DUK,EVRG,Utilities,Utilities,0.049628511976468385,True
+ES,WEC,Utilities,Utilities,0.04903906515582974,True
+AMAT,AMD,Information Technology,Information Technology,0.04901364742892885,True
+ED,PNW,Utilities,Utilities,0.04889504298273364,True
+EG,L,Financials,Financials,0.04887574360380649,True
+BAC,CFG,Financials,Financials,0.04882540275237061,True
+FANG,TRGP,Energy,Energy,0.048757611972894514,True
+CRH,VMC,Materials,Materials,0.048713066860921174,True
+BAC,FITB,Financials,Financials,0.04866082091144838,True
+AWK,SO,Utilities,Utilities,0.04862414798391079,True
+ETR,LNT,Utilities,Utilities,0.04855702116384189,True
+CEG,NRG,Utilities,Utilities,0.04843928742104541,True
+LII,MAS,Industrials,Industrials,0.04841938101178072,True
+TMO,WAT,Health Care,Health Care,0.04839160165915989,True
+EOG,OKE,Energy,Energy,0.04833995206362518,True
+BMY,PFE,Health Care,Health Care,0.04828096473646772,True
+ADBE,WDAY,Information Technology,Information Technology,0.04818185258042909,True
+HPE,MRVL,Information Technology,Information Technology,0.048096835679961356,True
+T,TMUS,Communication Services,Communication Services,0.04799416738819236,True
+PPL,SO,Utilities,Utilities,0.04798310269549057,True
+ETN,FLEX,Industrials,Information Technology,0.047804749645155103,False
+AEP,DTE,Utilities,Utilities,0.04771802813204406,True
+DTE,ES,Utilities,Utilities,0.04732465891792141,True
+CVX,VLO,Energy,Energy,0.04722916816621358,True
+CVS,UNH,Health Care,Health Care,0.04713802441430879,True
+SYK,ZBH,Health Care,Health Care,0.04685760110678848,True
+ADI,KLAC,Information Technology,Information Technology,0.04684761640618489,True
+PWR,VRT,Industrials,Industrials,0.04675405403657003,True
+ETN,VST,Industrials,Utilities,0.04654994144895718,False
+MPWR,MRVL,Information Technology,Information Technology,0.04651745955617298,True
+SO,XEL,Utilities,Utilities,0.04649474669469857,True
+GOOGL,AMZN,Communication Services,Consumer Discretionary,0.04635585923708884,False
+MRVL,MU,Information Technology,Information Technology,0.04632691591849185,True
+ADI,QCOM,Information Technology,Information Technology,0.04632520690893059,True
+CLX,PG,Consumer Staples,Consumer Staples,0.04621116043133103,True
+CL,GIS,Consumer Staples,Consumer Staples,0.045858904507173996,True
+CMS,PPL,Utilities,Utilities,0.04581187724212172,True
+CNP,EVRG,Utilities,Utilities,0.04575944563027268,True
+FIX,APH,Industrials,Information Technology,0.045740610371018335,False
+KIM,O,Real Estate,Real Estate,0.045709293396568706,True
+APA,XOM,Energy,Energy,0.04567100449918745,True
+AMT,O,Real Estate,Real Estate,0.045603911802171104,True
+FE,SO,Utilities,Utilities,0.04541697872895094,True
+CIEN,FLEX,Information Technology,Information Technology,0.04539936564131446,True
+AMD,KLAC,Information Technology,Information Technology,0.04536673218233199,True
+ANET,NVDA,Information Technology,Information Technology,0.04506005885722107,True
+RF,WFC,Financials,Financials,0.045046856599844996,True
+AEE,ED,Utilities,Utilities,0.0448267226367935,True
+AME,PH,Industrials,Industrials,0.04452025666407255,True
+NXPI,SWKS,Information Technology,Information Technology,0.04448509503428054,True
+FLEX,LRCX,Information Technology,Information Technology,0.04426159316296538,True
+ATO,DUK,Utilities,Utilities,0.044142575240689215,True
+PNW,WEC,Utilities,Utilities,0.04412514046371454,True
+AEE,PPL,Utilities,Utilities,0.04401942809136014,True
+MTB,USB,Financials,Financials,0.04395860820851821,True
+ADSK,CRM,Information Technology,Information Technology,0.04333201737028564,True
+AEP,CNP,Utilities,Utilities,0.04330571658009874,True
+GD,RTX,Industrials,Industrials,0.04328148344781225,True
+APA,CVX,Energy,Energy,0.04311737062148787,True
+AEP,ETR,Utilities,Utilities,0.042979677046534506,True
+ADSK,PTC,Information Technology,Information Technology,0.042946598054889304,True
+KHC,MKC,Consumer Staples,Consumer Staples,0.042866717220351035,True
+HBAN,WFC,Financials,Financials,0.04282945433431988,True
+CL,ED,Consumer Staples,Utilities,0.0426255589754828,False
+EOG,EXE,Energy,Energy,0.042483002693743464,True
+AEP,XEL,Utilities,Utilities,0.04238874720226671,True
+CPT,INVH,Real Estate,Real Estate,0.04227166863553377,True
+CNP,WEC,Utilities,Utilities,0.04201792971092845,True
+CINF,HIG,Financials,Financials,0.0420091267747107,True
+MKC,PEP,Consumer Staples,Consumer Staples,0.04200395834116242,True
+LITE,MU,Information Technology,Information Technology,0.04163471125157258,True
+AMD,TER,Information Technology,Information Technology,0.04160213007969613,True
+TMUS,VZ,Communication Services,Communication Services,0.041546315875270454,True
+MAA,PSA,Real Estate,Real Estate,0.041544128205862965,True
+ETN,ANET,Industrials,Information Technology,0.04148753795938006,False
+VRT,ANET,Industrials,Information Technology,0.041484193933038996,False
+ES,EVRG,Utilities,Utilities,0.04147271432730614,True
+HD,MAS,Consumer Discretionary,Industrials,0.041430561514369045,False
+EG,WRB,Financials,Financials,0.0413606537776181,True
+CMS,FE,Utilities,Utilities,0.04130869667265686,True
+FIX,CIEN,Industrials,Information Technology,0.04119588941774183,False
+SPGI,VRSK,Financials,Industrials,0.04103297362004859,False
+MDLZ,MKC,Consumer Staples,Consumer Staples,0.040998281848934004,True
+CVX,SLB,Energy,Energy,0.0409165725037475,True
+APH,AVGO,Information Technology,Information Technology,0.0407757111267095,True
+AVGO,LRCX,Information Technology,Information Technology,0.04077551946721739,True
+COP,SLB,Energy,Energy,0.040567951739952784,True
+DTE,ED,Utilities,Utilities,0.04047118059639571,True
+DUK,FE,Utilities,Utilities,0.040325124850327014,True
+DTE,XEL,Utilities,Utilities,0.04025001381798565,True
+CMS,XEL,Utilities,Utilities,0.040139051725430315,True
+CFG,SYF,Financials,Financials,0.039769687189947986,True
+ADI,KEYS,Information Technology,Information Technology,0.03963635952319318,True
+META,AMZN,Communication Services,Consumer Discretionary,0.03963503882739456,False
+ANET,CDNS,Information Technology,Information Technology,0.039626052194668276,True
+CMS,ES,Utilities,Utilities,0.03960086005048365,True
+FIX,VST,Industrials,Utilities,0.03953384211277978,False
+NI,WEC,Utilities,Utilities,0.03943816795404308,True
+MRSH,VRSK,Financials,Industrials,0.039263345935088914,False
+CNP,SRE,Utilities,Utilities,0.03911700902855705,True
+BAC,HBAN,Financials,Financials,0.03900436341203219,True
+AVGO,CIEN,Information Technology,Information Technology,0.03887463356569817,True
+EOG,TPL,Energy,Energy,0.0387575080284246,True
+OKE,XOM,Energy,Energy,0.03872488519715019,True
+CNP,LNT,Utilities,Utilities,0.03870945384319121,True
+ANET,CIEN,Information Technology,Information Technology,0.03857262788382335,True
+ACGL,AJG,Financials,Financials,0.03856266287954289,True
+ATO,CMS,Utilities,Utilities,0.038205396196391524,True
+EOG,TRGP,Energy,Energy,0.03815996808292515,True
+FE,PEG,Utilities,Utilities,0.03801647213500286,True
+ETN,JBL,Industrials,Information Technology,0.03796468934790137,False
+COP,TRGP,Energy,Energy,0.03795721218480777,True
+D,ED,Utilities,Utilities,0.03768504943596075,True
+O,ED,Real Estate,Utilities,0.0376580741505132,False
+CB,PGR,Financials,Financials,0.0375873968896273,True
+FLEX,MU,Information Technology,Information Technology,0.03757424042622755,True
+CAT,GLW,Industrials,Information Technology,0.03733211662877441,False
+AMAT,MPWR,Information Technology,Information Technology,0.03727208054195766,True
+BAC,STT,Financials,Financials,0.0371242924326608,True
+D,LNT,Utilities,Utilities,0.03707424049349138,True
+COP,CF,Energy,Materials,0.03692905357973517,False
+AVGO,MU,Information Technology,Information Technology,0.036905406206767494,True
+ES,SO,Utilities,Utilities,0.036766350803196235,True
+INTC,LRCX,Information Technology,Information Technology,0.036753097457523316,True
+CVX,OKE,Energy,Energy,0.03666314785688927,True
+AEP,PPL,Utilities,Utilities,0.03661092280361022,True
+DOV,PH,Industrials,Industrials,0.036549338235526765,True
+NI,PPL,Utilities,Utilities,0.036009151853868486,True
+VLO,XOM,Energy,Energy,0.03595035271384961,True
+DVN,OKE,Energy,Energy,0.035821378555408734,True
+VRT,COHR,Industrials,Information Technology,0.035817065009426004,False
+LNT,SO,Utilities,Utilities,0.03578255039171918,True
+AMD,QCOM,Information Technology,Information Technology,0.03575669723076002,True
+CNP,ETR,Utilities,Utilities,0.03559947225286974,True
+FANG,MPC,Energy,Energy,0.035595879156504334,True
+AIG,MET,Financials,Financials,0.03555194943346476,True
+EG,HIG,Financials,Financials,0.03553073858100368,True
+EVRG,WEC,Utilities,Utilities,0.03545970140517531,True
+LRCX,STX,Information Technology,Information Technology,0.035433924468616707,True
+EQT,WMB,Energy,Energy,0.03541884302198964,True
+MRVL,P,Information Technology,Information Technology,0.035359383973774965,True
+EXE,WMB,Energy,Energy,0.03516546839128449,True
+EXC,LNT,Utilities,Utilities,0.03506188838642762,True
+PWR,APH,Industrials,Information Technology,0.03485093900528239,False
+AEP,NI,Utilities,Utilities,0.03483469688752132,True
+MAR,HST,Consumer Discretionary,Real Estate,0.03477862634949864,False
+COHR,MPWR,Information Technology,Information Technology,0.0347106766359151,True
+COP,OKE,Energy,Energy,0.03460729008385851,True
+CFG,WFC,Financials,Financials,0.034571226023247685,True
+ED,LNT,Utilities,Utilities,0.03456081849754909,True
+INTU,TYL,Information Technology,Information Technology,0.03448212800482251,True
+DTE,PPL,Utilities,Utilities,0.0344518376474834,True
+INTC,MU,Information Technology,Information Technology,0.0344320151891769,True
+LITE,STX,Information Technology,Information Technology,0.034421556386931076,True
+GLW,KEYS,Information Technology,Information Technology,0.034259862289080525,True
+AMAT,MRVL,Information Technology,Information Technology,0.03423729492783755,True
+IQV,RVTY,Health Care,Health Care,0.034212249841013,True
+COP,MPC,Energy,Energy,0.0341553905791233,True
+AEP,ED,Utilities,Utilities,0.03414675768690735,True
+ADI,LRCX,Information Technology,Information Technology,0.03399781661074888,True
+FIX,HUBB,Industrials,Industrials,0.03389491778369447,True
+MDT,SYK,Health Care,Health Care,0.033635216096398114,True
+CL,PEP,Consumer Staples,Consumer Staples,0.03350899625953486,True
+KEY,PNC,Financials,Financials,0.033401366065057364,True
+DTE,PEG,Utilities,Utilities,0.033361292489371766,True
+COF,WFC,Financials,Financials,0.033342587890970624,True
+CINF,WRB,Financials,Financials,0.03332349637419102,True
+EOG,PSX,Energy,Energy,0.03328203935851819,True
+ACGL,WRB,Financials,Financials,0.0331056839211496,True
+AVGO,KLAC,Information Technology,Information Technology,0.0328800059693193,True
+CFG,COF,Financials,Financials,0.03287142896434546,True
+OKTA,TWLO,Information Technology,Information Technology,0.03265040948172214,True
+DOC,FRT,Real Estate,Real Estate,0.03252352109525819,True
+MCD,KO,Consumer Discretionary,Consumer Staples,0.03246199963503518,False
+ETR,PPL,Utilities,Utilities,0.032299033687437,True
+TYL,WDAY,Information Technology,Information Technology,0.032231445817074204,True
+LEN,MAS,Consumer Discretionary,Industrials,0.032180647221917,False
+FE,PNW,Utilities,Utilities,0.03195947841554792,True
+DOC,UDR,Real Estate,Real Estate,0.031952636387881296,True
+CMS,NEE,Utilities,Utilities,0.031828501103111986,True
+O,WELL,Real Estate,Real Estate,0.031821455895387304,True
+SRE,XEL,Utilities,Utilities,0.03178663605744691,True
+CMS,NI,Utilities,Utilities,0.03177615187064248,True
+AJG,PGR,Financials,Financials,0.0314657264710278,True
+KLAC,MU,Information Technology,Information Technology,0.03133490978455511,True
+AWK,PPL,Utilities,Utilities,0.031243106835641122,True
+PWR,VST,Industrials,Utilities,0.031142130916440972,False
+ES,PPL,Utilities,Utilities,0.031017518231435007,True
+D,EVRG,Utilities,Utilities,0.030982156574410977,True
+ALL,CB,Financials,Financials,0.030962940262577638,True
+AMD,FLEX,Information Technology,Information Technology,0.03093608091128322,True
+EVRG,SO,Utilities,Utilities,0.03087237367904947,True
+AEP,PNW,Utilities,Utilities,0.030864136346431034,True
+PNW,XEL,Utilities,Utilities,0.0308166592200619,True
+ADI,AMAT,Information Technology,Information Technology,0.030756166033860503,True
+ES,NEE,Utilities,Utilities,0.030628329983510814,True
+FDS,ACN,Financials,Information Technology,0.03062395057107517,False
+C,SYF,Financials,Financials,0.03036188883893541,True
+NI,PNW,Utilities,Utilities,0.030149856293854672,True
+LNT,SRE,Utilities,Utilities,0.030036571074903942,True
+JNJ,MRK,Health Care,Health Care,0.02993854598444162,True
+LRCX,QCOM,Information Technology,Information Technology,0.029920136620342253,True
+AMD,MU,Information Technology,Information Technology,0.029910474547695767,True
+ES,XEL,Utilities,Utilities,0.029903776823983843,True
+DTE,SO,Utilities,Utilities,0.02988499891331809,True
+AIG,L,Financials,Financials,0.02973451489832093,True
+AEE,FE,Utilities,Utilities,0.02967526382848314,True
+CAT,TER,Industrials,Information Technology,0.02965719842865707,False
+KEY,WFC,Financials,Financials,0.02955377429178246,True
+ETN,GLW,Industrials,Information Technology,0.029511040948932407,False
+D,WEC,Utilities,Utilities,0.02941188882982259,True
+A,IQV,Health Care,Health Care,0.029379299106993818,True
+DUK,NEE,Utilities,Utilities,0.029373462517519162,True
+CMS,EVRG,Utilities,Utilities,0.029325025581748064,True
+KLAC,MRVL,Information Technology,Information Technology,0.02928995494257943,True
+COHR,KEYS,Information Technology,Information Technology,0.029260699608678678,True
+TPL,TRGP,Energy,Energy,0.029222892914677508,True
+FIX,LITE,Industrials,Information Technology,0.029136818413729285,False
+KEYS,LRCX,Information Technology,Information Technology,0.0290137299304309,True
+O,AWK,Real Estate,Utilities,0.02883387383850827,False
+AWK,WEC,Utilities,Utilities,0.028795819403504702,True
+CRWD,PLTR,Information Technology,Information Technology,0.02874148075940293,True
+FCX,NEM,Materials,Materials,0.028700931662748484,True
+ON,TER,Information Technology,Information Technology,0.028684129522698762,True
+MTB,WFC,Financials,Financials,0.02864411080907134,True
+MTD,RVTY,Health Care,Health Care,0.028264033977939276,True
+AIG,PRU,Financials,Financials,0.028226334108154442,True
+O,DUK,Real Estate,Utilities,0.02814182010874071,False
+CIEN,MRVL,Information Technology,Information Technology,0.028108126425108258,True
+ATO,DTE,Utilities,Utilities,0.027995495483785868,True
+HIG,PGR,Financials,Financials,0.02791530553377506,True
+KLAC,NVDA,Information Technology,Information Technology,0.027889774280541974,True
+AEE,D,Utilities,Utilities,0.027746581329228616,True
+PRU,WFC,Financials,Financials,0.027667463191419123,True
+ABT,MDT,Health Care,Health Care,0.02753564195959884,True
+LOW,NVR,Consumer Discretionary,Consumer Discretionary,0.027529022758992126,True
+CMS,EXC,Utilities,Utilities,0.02748058801469272,True
+EXC,WEC,Utilities,Utilities,0.027388728314721826,True
+EQIX,IRM,Real Estate,Real Estate,0.02696345860184771,True
+FDS,IT,Financials,Information Technology,0.02695892226503779,False
+AIG,EG,Financials,Financials,0.026586362657107565,True
+HAL,TRGP,Energy,Energy,0.026567327586692155,True
+FLEX,HPE,Information Technology,Information Technology,0.026531496426224536,True
+JBL,KEYS,Information Technology,Information Technology,0.02649572855179132,True
+ADSK,WDAY,Information Technology,Information Technology,0.026380527891731242,True
+ES,LNT,Utilities,Utilities,0.02630227575448296,True
+DUK,ES,Utilities,Utilities,0.0260305820212239,True
+COHR,FLEX,Information Technology,Information Technology,0.026020504934086246,True
+DTE,PNW,Utilities,Utilities,0.02590321535088332,True
+NEE,SO,Utilities,Utilities,0.025891415692685573,True
+CRL,RVTY,Health Care,Health Care,0.025840426500270033,True
+COP,LYB,Energy,Materials,0.025828354764704235,False
+COHR,TER,Information Technology,Information Technology,0.025596973625878656,True
+APH,KLAC,Information Technology,Information Technology,0.025596780075753223,True
+MDLZ,SJM,Consumer Staples,Consumer Staples,0.02555821441810874,True
+MCHP,SWKS,Information Technology,Information Technology,0.025540341793184727,True
+ANET,MRVL,Information Technology,Information Technology,0.02536416114296998,True
+LRCX,MRVL,Information Technology,Information Technology,0.025209473889935646,True
+BAC,BNY,Financials,Financials,0.02520877553489727,True
+HAL,PSX,Energy,Energy,0.02515004665669376,True
+APA,TPL,Energy,Energy,0.025127419179028353,True
+CMS,D,Utilities,Utilities,0.025126300368777187,True
+CAT,VRSK,Industrials,Industrials,-0.025102516572486813,True
+MCHP,MPWR,Information Technology,Information Technology,0.025021560513150933,True
+AMAT,AVGO,Information Technology,Information Technology,0.02500024731842886,True
+EOG,CF,Energy,Materials,0.024977215765804046,False
+BKR,TRGP,Energy,Energy,0.024845134097988872,True
+GLW,LRCX,Information Technology,Information Technology,0.02478545107081317,True
+PWR,CIEN,Industrials,Information Technology,0.02466125628519225,False
+FDX,UPS,Industrials,Industrials,0.024586247196615073,True
+AOS,MAS,Industrials,Industrials,0.0244833334899619,True
+CNP,PNW,Utilities,Utilities,0.02447815930365506,True
+PSX,LYB,Energy,Materials,0.024363114292661615,False
+HOOD,IBKR,Financials,Financials,0.02429617411952816,True
+IBKR,AWK,Financials,Utilities,-0.024268385351349096,False
+LII,TT,Industrials,Industrials,0.024179980702828705,True
+DTE,SRE,Utilities,Utilities,0.024019371407279416,True
+FRT,UDR,Real Estate,Real Estate,0.023920193494155875,True
+ETN,KLAC,Industrials,Information Technology,0.023782109534566283,False
+HSY,KHC,Consumer Staples,Consumer Staples,0.02363663877400327,True
+AJG,CB,Financials,Financials,0.02360133977972677,True
+ACGL,PGR,Financials,Financials,0.023527722109205205,True
+AIZ,L,Financials,Financials,0.023491700958656533,True
+FANG,SLB,Energy,Energy,0.023454050455372064,True
+XOM,CF,Energy,Materials,0.023398899124430335,False
+APH,GLW,Information Technology,Information Technology,0.02334336647734812,True
+EXE,KMI,Energy,Energy,0.023140461696696084,True
+ETR,SO,Utilities,Utilities,0.02310032297280175,True
+RF,TFC,Financials,Financials,0.02306025060197333,True
+AJG,ERIE,Financials,Financials,0.022868612932443515,True
+EQT,TRGP,Energy,Energy,0.022837718777402257,True
+GD,LDOS,Industrials,Industrials,0.022837322019805872,True
+PLD,PSA,Real Estate,Real Estate,0.02282843890252498,True
+EOG,SLB,Energy,Energy,0.022778647544995947,True
+BRO,WTW,Financials,Financials,0.02271509758230109,True
+DASH,XYZ,Consumer Discretionary,Financials,0.022712587419915605,False
+APH,CIEN,Information Technology,Information Technology,0.022683122755542566,True
+EME,HUBB,Industrials,Industrials,0.022650675790807224,True
+MPC,XOM,Energy,Energy,0.022597767338226615,True
+AMAT,INTC,Information Technology,Information Technology,0.022438034800324736,True
+CRM,OKTA,Information Technology,Information Technology,0.022390373936211853,True
+ATO,AWK,Utilities,Utilities,0.022346055615678276,True
+KLAC,MCHP,Information Technology,Information Technology,0.022337283120501195,True
+CMI,PCAR,Industrials,Industrials,0.0223040244549366,True
+DHI,MAS,Consumer Discretionary,Industrials,0.022206985186159118,False
+ACGL,TRV,Financials,Financials,0.022038569863096394,True
+D,NEE,Utilities,Utilities,0.021993649300314347,True
+MCO,MSCI,Financials,Financials,0.021752188389115787,True
+EXC,PNW,Utilities,Utilities,0.021521210030714565,True
+USB,WFC,Financials,Financials,0.021433569171044303,True
+AMT,DUK,Real Estate,Utilities,0.021353286396158133,False
+AME,HUBB,Industrials,Industrials,0.021315232335084155,True
+JBL,KLAC,Information Technology,Information Technology,0.02129948555218159,True
+DVN,PSX,Energy,Energy,0.02111281385114562,True
+AMP,PFG,Financials,Financials,0.020983089550969575,True
+PEG,WEC,Utilities,Utilities,0.020949459361756795,True
+CVX,FANG,Energy,Energy,0.02091576134944566,True
+LRCX,MCHP,Information Technology,Information Technology,0.020826659171140405,True
+AMAT,FLEX,Information Technology,Information Technology,0.020611570821068362,True
+KLAC,NXPI,Information Technology,Information Technology,0.0206014142815962,True
+KO,DUK,Consumer Staples,Utilities,0.02053834181776227,False
+APO,BX,Financials,Financials,0.020515481728407624,True
+HPQ,NTAP,Information Technology,Information Technology,0.020372130927358616,True
+ABBV,JNJ,Health Care,Health Care,0.02028764803484749,True
+JBL,LRCX,Information Technology,Information Technology,0.02028639330375943,True
+AMT,PSA,Real Estate,Real Estate,0.020201601031631412,True
+O,LNT,Real Estate,Utilities,0.02019030519061068,False
+CIEN,KEYS,Information Technology,Information Technology,0.020161277478641774,True
+EME,FLEX,Industrials,Information Technology,0.01999358621298836,False
+ETN,COHR,Industrials,Information Technology,0.019958813636207554,False
+MU,TER,Information Technology,Information Technology,0.019942344896548562,True
+CNP,ED,Utilities,Utilities,0.01990371616335141,True
+BNY,C,Financials,Financials,0.019872487448289993,True
+AMAT,GLW,Information Technology,Information Technology,0.01983011435645358,True
+AIG,TRV,Financials,Financials,0.019712608185963546,True
+AMAT,NVDA,Information Technology,Information Technology,0.019704007764107273,True
+AMAT,COHR,Information Technology,Information Technology,0.01952454357933922,True
+AMD,INTC,Information Technology,Information Technology,0.019511622828732686,True
+ATO,FE,Utilities,Utilities,0.01946979228460185,True
+MTB,TFC,Financials,Financials,0.019426896551558145,True
+ED,EVRG,Utilities,Utilities,0.019410364367711593,True
+REG,UDR,Real Estate,Real Estate,0.019395364099950713,True
+APH,FLEX,Information Technology,Information Technology,0.01931848015816588,True
+LITE,LRCX,Information Technology,Information Technology,0.01931351747624339,True
+PWR,COHR,Industrials,Information Technology,0.019309737233203093,False
+LITE,WDC,Information Technology,Information Technology,0.01930897901776174,True
+TRGP,XOM,Energy,Energy,0.01921468875344318,True
+FDS,ADP,Financials,Industrials,0.01919483887979822,False
+CMS,EIX,Utilities,Utilities,0.01910811536053987,True
+O,WEC,Real Estate,Utilities,0.01904523102791746,False
+PNW,PPL,Utilities,Utilities,0.01901577759622851,True
+CNP,EXC,Utilities,Utilities,0.018974055146727575,True
+MPWR,QCOM,Information Technology,Information Technology,0.018965647987599477,True
+CRH,MLM,Materials,Materials,0.018950900249600267,True
+CNP,SO,Utilities,Utilities,0.01893481829738785,True
+COHR,LRCX,Information Technology,Information Technology,0.018921672211281614,True
+ETN,MRVL,Industrials,Information Technology,0.01892018715186698,False
+CMS,CNP,Utilities,Utilities,0.018875747598698478,True
+ATO,XEL,Utilities,Utilities,0.018775779374528637,True
+ETN,AMAT,Industrials,Information Technology,0.018759330954246093,False
+ADI,MRVL,Information Technology,Information Technology,0.01869876378562241,True
+KEY,PRU,Financials,Financials,0.01867660140428371,True
+CAT,EMR,Industrials,Industrials,0.01867409818901494,True
+CB,CINF,Financials,Financials,0.01856487775739357,True
+PEG,PPL,Utilities,Utilities,0.018521533534062246,True
+VRSK,TER,Industrials,Information Technology,-0.018482156197645642,False
+FLEX,KLAC,Information Technology,Information Technology,0.018387563140695715,True
+CNP,DUK,Utilities,Utilities,0.018375242814282003,True
+HD,PHM,Consumer Discretionary,Consumer Discretionary,0.018367386345754647,True
+AWK,EXC,Utilities,Utilities,0.01836635594710197,True
+FIX,TT,Industrials,Industrials,0.01834006109100822,True
+PNC,WFC,Financials,Financials,0.01825831607673215,True
+ALL,CINF,Financials,Financials,0.018164415398612414,True
+FE,LNT,Utilities,Utilities,0.018045824106185594,True
+DOC,KIM,Real Estate,Real Estate,0.017974284476150786,True
+LITE,MRVL,Information Technology,Information Technology,0.017967968989800628,True
+MRSH,ADP,Financials,Industrials,0.01794949192058741,False
+LRCX,ON,Information Technology,Information Technology,0.01794861334571378,True
+COP,VLO,Energy,Energy,0.017942171277537864,True
+DUK,EIX,Utilities,Utilities,0.017839902371051597,True
+ETN,LITE,Industrials,Information Technology,0.017801053538946312,False
+ICE,NDAQ,Financials,Financials,0.01760299801053296,True
+CIEN,STX,Information Technology,Information Technology,0.017521667313160696,True
+DTE,ETR,Utilities,Utilities,0.017507457345846893,True
+EME,APH,Industrials,Information Technology,0.017495015550674016,False
+D,PPL,Utilities,Utilities,0.017490341831869528,True
+GIS,LRCX,Consumer Staples,Information Technology,-0.017453359395204503,False
+FIX,JCI,Industrials,Industrials,0.01742225179521058,True
+PWR,FLEX,Industrials,Information Technology,0.01742107277277345,False
+TER,TXN,Information Technology,Information Technology,0.01739775507681531,True
+KEYS,KLAC,Information Technology,Information Technology,0.01717912085730321,True
+CCL,DAL,Consumer Discretionary,Industrials,0.017154822307618115,False
+KO,ED,Consumer Staples,Utilities,0.017139166037278022,False
+COHR,JBL,Information Technology,Information Technology,0.017088039614926536,True
+EME,VRT,Industrials,Industrials,0.017036055263187022,True
+JBL,TER,Information Technology,Information Technology,0.016954899915816994,True
+D,FE,Utilities,Utilities,0.016951076293959207,True
+AEE,SRE,Utilities,Utilities,0.01691066841117128,True
+AEP,D,Utilities,Utilities,0.01690246230892131,True
+DVN,VLO,Energy,Energy,0.01677989478932985,True
+REG,SPG,Real Estate,Real Estate,0.016763818809500935,True
+AMAT,WDC,Information Technology,Information Technology,0.016640753087890026,True
+CVX,MPC,Energy,Energy,0.0166406071655771,True
+AMAT,NXPI,Information Technology,Information Technology,0.016633648052936222,True
+ETR,SRE,Utilities,Utilities,0.016582359776181336,True
+PPL,WEC,Utilities,Utilities,0.01654159369273085,True
+BAC,USB,Financials,Financials,0.01649083023021875,True
+DVN,MPC,Energy,Energy,0.016380240938924297,True
+REG,VTR,Real Estate,Real Estate,0.01636735854168443,True
+CNP,PEG,Utilities,Utilities,0.016247503330567924,True
+DELL,FLEX,Information Technology,Information Technology,0.01619623069677571,True
+DVN,EXE,Energy,Energy,0.016155082091429844,True
+KO,AWK,Consumer Staples,Utilities,0.016093886834378606,False
+CVS,HUM,Health Care,Health Care,0.0160875005015472,True
+PAYX,VRSK,Industrials,Industrials,0.016042494757734557,True
+AFL,CB,Financials,Financials,0.016035193107243603,True
+AEP,ATO,Utilities,Utilities,0.016019908336972543,True
+APA,PSX,Energy,Energy,0.01600056279894679,True
+LNT,PPL,Utilities,Utilities,0.015954257731576413,True
+EVRG,EXC,Utilities,Utilities,0.01592006721976935,True
+JNJ,ED,Health Care,Utilities,0.015847130536151135,False
+O,UDR,Real Estate,Real Estate,0.015805740961560195,True
+AEP,NEE,Utilities,Utilities,0.015766305043148205,True
+AWK,LNT,Utilities,Utilities,0.015524438442204377,True
+CNP,FE,Utilities,Utilities,0.015416643354130953,True
+ETN,AVGO,Industrials,Information Technology,0.015387545894244868,False
+ATO,PPL,Utilities,Utilities,0.0152807862131511,True
+FDS,ROP,Financials,Information Technology,0.015212889714165493,False
+APA,MPC,Energy,Energy,0.015199833660424914,True
+CCL,UAL,Consumer Discretionary,Industrials,0.015139658349475362,False
+HSY,KO,Consumer Staples,Consumer Staples,0.015056996196311376,True
+FANG,PSX,Energy,Energy,0.014882593257659022,True
+HII,NOC,Industrials,Industrials,0.014675869766537626,True
+APH,JBL,Information Technology,Information Technology,0.014654144321577516,True
+PSA,UDR,Real Estate,Real Estate,0.014629205544139311,True
+OXY,CF,Energy,Materials,0.014619640292296615,False
+HD,NVR,Consumer Discretionary,Consumer Discretionary,0.014284813242295588,True
+ATO,SRE,Utilities,Utilities,0.014253554921842767,True
+AFL,WRB,Financials,Financials,0.014182558026868387,True
+VRT,KLAC,Industrials,Information Technology,0.014177474470572026,False
+INTC,KLAC,Information Technology,Information Technology,0.014170455153101573,True
+DELL,HPQ,Information Technology,Information Technology,0.014105668827780032,True
+LRCX,NVDA,Information Technology,Information Technology,0.013921058686945922,True
+ON,SWKS,Information Technology,Information Technology,0.013899652200617877,True
+DVN,CF,Energy,Materials,0.01382959947293275,False
+NVDA,SMCI,Information Technology,Information Technology,0.01367965222426536,True
+MRSH,FLEX,Financials,Information Technology,-0.01367212350598562,False
+VRT,AVGO,Industrials,Information Technology,0.013665312238229694,False
+MRSH,CAT,Financials,Industrials,-0.013571083356257263,False
+CPT,DOC,Real Estate,Real Estate,0.013414036478713792,True
+FRT,VMRK,Real Estate,Real Estate,0.013388893479260023,True
+CB,MRSH,Financials,Financials,0.013355803054522834,True
+FTNT,NOW,Information Technology,Information Technology,0.01306167847365182,True
+NI,XEL,Utilities,Utilities,0.013047105860991717,True
+D,XEL,Utilities,Utilities,0.013023156390062955,True
+MPC,LYB,Energy,Materials,0.013010638116862634,False
+BKR,FANG,Energy,Energy,0.012889639203043673,True
+HAL,VLO,Energy,Energy,0.012817487730035802,True
+AFL,ALL,Financials,Financials,0.012753310291498721,True
+ETN,MPWR,Industrials,Information Technology,0.012649825910273095,False
+CMS,PNW,Utilities,Utilities,0.012432642177396666,True
+AEE,AEP,Utilities,Utilities,0.012427623495965852,True
+PWR,AMAT,Industrials,Information Technology,0.012377555420386792,False
+DHI,HD,Consumer Discretionary,Consumer Discretionary,0.012328693913152092,True
+ETN,CIEN,Industrials,Information Technology,0.01222021399175608,False
+AMAT,ON,Information Technology,Information Technology,0.012123941607447852,True
+DHR,MTD,Health Care,Health Care,0.012087576839253596,True
+JBL,WDC,Information Technology,Information Technology,0.012011493168895073,True
+DVN,LYB,Energy,Materials,0.011925413532055526,False
+GIS,PG,Consumer Staples,Consumer Staples,0.011894186754534103,True
+ACGL,CINF,Financials,Financials,0.0117763024674146,True
+ADI,SWKS,Information Technology,Information Technology,0.011774868581137658,True
+RSG,ED,Industrials,Utilities,0.011660448525533744,False
+AEE,SO,Utilities,Utilities,0.011646546456091325,True
+ALL,WRB,Financials,Financials,0.0116410630045143,True
+AMAT,MCHP,Information Technology,Information Technology,0.011622787975309318,True
+MAA,O,Real Estate,Real Estate,0.011613921713135538,True
+CRWD,TWLO,Information Technology,Information Technology,0.011551272829910681,True
+AVGO,COHR,Information Technology,Information Technology,0.011493059628618865,True
+MCD,CL,Consumer Discretionary,Consumer Staples,0.011209725944122697,False
+EXC,NI,Utilities,Utilities,0.011188912105704992,True
+VRT,VST,Industrials,Utilities,0.011105197786378408,False
+COHR,MU,Information Technology,Information Technology,0.011072588138966144,True
+SRE,WEC,Utilities,Utilities,0.010963529825759814,True
+APA,EXE,Energy,Energy,0.01093187470427713,True
+BAC,RF,Financials,Financials,0.010724612102577875,True
+BAC,MET,Financials,Financials,0.010595524666516653,True
+AWK,NEE,Utilities,Utilities,0.010509002903874054,True
+ACGL,MRSH,Financials,Financials,0.010472108070700955,True
+OXY,LYB,Energy,Materials,0.010402227489538568,False
+DHI,LOW,Consumer Discretionary,Consumer Discretionary,0.010393644668857987,True
+ILMN,RVTY,Health Care,Health Care,0.010310771370336074,True
+XOM,LYB,Energy,Materials,0.010263318748313143,False
+EVRG,PEG,Utilities,Utilities,0.010250171315223194,True
+GLW,STX,Information Technology,Information Technology,0.010225858694224255,True
+ACN,WDAY,Information Technology,Information Technology,0.010179184441977431,True
+ACGL,AIG,Financials,Financials,0.010177506805421078,True
+APA,LYB,Energy,Materials,0.010134522846995175,False
+AWK,ES,Utilities,Utilities,0.010095076980061546,True
+ED,XEL,Utilities,Utilities,0.010063628726769275,True
+VRT,LITE,Industrials,Information Technology,0.009921206087974659,False
+CIEN,TER,Information Technology,Information Technology,0.009740933683817806,True
+PPL,SRE,Utilities,Utilities,0.009669162658353265,True
+BE,PWR,Industrials,Industrials,0.009555852082547448,True
+EXE,TRGP,Energy,Energy,0.009513153934561824,True
+MRVL,ON,Information Technology,Information Technology,0.009455432101650084,True
+AEE,ES,Utilities,Utilities,0.009439609204716195,True
+CCI,WEC,Real Estate,Utilities,0.009413251143188394,False
+DUK,PEG,Utilities,Utilities,0.009403208373092699,True
+CIEN,JBL,Information Technology,Information Technology,0.009379252831532247,True
+FRT,O,Real Estate,Real Estate,0.009368425000628155,True
+DTE,FE,Utilities,Utilities,0.009257984665944364,True
+SYF,WFC,Financials,Financials,0.009212669669460894,True
+AMAT,QCOM,Information Technology,Information Technology,0.0091449863684391,True
+MPC,TRGP,Energy,Energy,0.009137462454037364,True
+FLEX,WDC,Information Technology,Information Technology,0.00904653062209745,True
+ETN,TER,Industrials,Information Technology,0.009019226199263774,False
+HRL,KHC,Consumer Staples,Consumer Staples,0.00887000116893541,True
+MPWR,MU,Information Technology,Information Technology,0.008855159176730429,True
+PPL,XEL,Utilities,Utilities,0.00873521127453401,True
+MS,WFC,Financials,Financials,0.008627915804941324,True
+PWR,CEG,Industrials,Utilities,0.008583512703287863,False
+DUK,ETR,Utilities,Utilities,0.008562114100581856,True
+BRK-B,CB,Financials,Financials,0.008492959664573023,True
+DELL,P,Information Technology,Information Technology,0.008453925921736122,True
+AMAT,STX,Information Technology,Information Technology,0.008440943765250897,True
+VRT,FLEX,Industrials,Information Technology,0.008434686432389047,False
+JPM,MS,Financials,Financials,0.008213859529925671,True
+MCHP,TER,Information Technology,Information Technology,0.008210660547885575,True
+FITB,WFC,Financials,Financials,0.008140137183819968,True
+ETN,LRCX,Industrials,Information Technology,0.008039679936965685,False
+ABT,SYK,Health Care,Health Care,0.00800460539770037,True
+ATO,EXC,Utilities,Utilities,0.007985764633243301,True
+ABBV,AMGN,Health Care,Health Care,0.007952415013695651,True
+VEEV,NOW,Health Care,Information Technology,0.00795200400163781,False
+LOW,SHW,Consumer Discretionary,Materials,0.007898195958718542,False
+CVS,ELV,Health Care,Health Care,0.007885726829217708,True
+BKR,CVX,Energy,Energy,0.007789477294855702,True
+COHR,WDC,Information Technology,Information Technology,0.007765590240091296,True
+LHX,RTX,Industrials,Industrials,0.0077242220815356396,True
+HAL,OKE,Energy,Energy,0.007707212557989673,True
+PEP,SJM,Consumer Staples,Consumer Staples,0.007646519971587267,True
+EMR,ETN,Industrials,Industrials,0.0076014470097668305,True
+FE,XEL,Utilities,Utilities,0.007585962231132923,True
+MS,RJF,Financials,Financials,0.0075835241009664135,True
+ANET,MPWR,Information Technology,Information Technology,0.0075823600247317624,True
+AMAT,APH,Information Technology,Information Technology,0.007563173242328796,True
+KEY,SYF,Financials,Financials,0.007549577365483448,True
+MRVL,QCOM,Information Technology,Information Technology,0.007499020451502731,True
+FIX,GLW,Industrials,Information Technology,0.007335333665701266,False
+NCLH,UAL,Consumer Discretionary,Industrials,0.007202301182053706,False
+BKR,COP,Energy,Energy,0.007061074547786482,True
+ACGL,ALL,Financials,Financials,0.006981194166206505,True
+AME,TT,Industrials,Industrials,0.006948214416088454,True
+ATO,EVRG,Utilities,Utilities,0.006880196729556121,True
+KO,MKC,Consumer Staples,Consumer Staples,0.00675044909841789,True
+APH,VST,Information Technology,Utilities,0.006678436728462063,False
+CVX,KMI,Energy,Energy,0.00657663021173529,True
+DUK,NI,Utilities,Utilities,0.006560380929155706,True
+PSX,SLB,Energy,Energy,0.006549378920903398,True
+BRO,ERIE,Financials,Financials,0.006524976429753866,True
+AEP,AWK,Utilities,Utilities,0.006429626075687843,True
+ES,FE,Utilities,Utilities,0.006427315602491816,True
+BXP,ESS,Real Estate,Real Estate,0.006410203157285484,True
+HII,LMT,Industrials,Industrials,0.006388980208584862,True
+DTE,EIX,Utilities,Utilities,0.006289112160116639,True
+BAC,KEY,Financials,Financials,0.00625033458196627,True
+FANG,VLO,Energy,Energy,0.00620472050231378,True
+DTE,NEE,Utilities,Utilities,0.006196210754737944,True
+PNW,SRE,Utilities,Utilities,0.006168571147751914,True
+O,PLD,Real Estate,Real Estate,0.0061587872461860765,True
+MCD,PEP,Consumer Discretionary,Consumer Staples,0.006073447694694746,False
+CFG,PRU,Financials,Financials,0.006012997421095247,True
+GIS,ED,Consumer Staples,Utilities,0.00596863129743702,False
+HII,LHX,Industrials,Industrials,0.005961659762259431,True
+BAC,NTRS,Financials,Financials,0.005919794979797246,True
+AFL,PRU,Financials,Financials,0.005905997931405979,True
+OKTA,PANW,Information Technology,Information Technology,0.005838640724317902,True
+LRCX,ED,Information Technology,Utilities,-0.00578100071227727,False
+AMAT,JBL,Information Technology,Information Technology,0.005737340497803623,True
+APA,VLO,Energy,Energy,0.005711419417097765,True
+BAC,TFC,Financials,Financials,0.005687367426028488,True
+DOV,IR,Industrials,Industrials,0.005636304156623427,True
+AVGO,ORCL,Information Technology,Information Technology,0.005557795526818436,True
+CHD,PEP,Consumer Staples,Consumer Staples,0.005494839519808928,True
+DVN,SLB,Energy,Energy,0.005435674603366273,True
+CINF,EG,Financials,Financials,0.005371413781282748,True
+ETN,HPE,Industrials,Information Technology,0.005314488220266609,False
+ADP,ROP,Industrials,Information Technology,0.00523523022933995,False
+AVGO,P,Information Technology,Information Technology,0.00522276372823134,True
+O,SO,Real Estate,Utilities,0.005188757255446873,False
+CNP,XEL,Utilities,Utilities,0.005121611870274977,True
+BR,PAYX,Industrials,Industrials,0.005086214123836254,True
+JBL,LITE,Information Technology,Information Technology,0.0050624815033531055,True
+EXR,MAA,Real Estate,Real Estate,0.005062362439423974,True
+ADP,TER,Industrials,Information Technology,-0.005042254843448706,False
+ETN,WDC,Industrials,Information Technology,0.004917279433443947,False
+CAT,WAB,Industrials,Industrials,0.004865995409672841,True
+ANET,KLAC,Information Technology,Information Technology,0.004848466459749837,True
+DOC,ESS,Real Estate,Real Estate,0.004846638809311976,True
+BEN,TROW,Financials,Financials,0.004687538537869867,True
+LRCX,P,Information Technology,Information Technology,0.0045630492846607295,True
+LNT,PEG,Utilities,Utilities,0.004495447138371784,True
+EXR,O,Real Estate,Real Estate,0.004412669105481336,True
+BAC,PRU,Financials,Financials,0.004386632891521747,True
+EXE,FANG,Energy,Energy,0.0042131438467915595,True
+NVR,MAS,Consumer Discretionary,Industrials,0.00421204866941092,False
+GLW,WDC,Information Technology,Information Technology,0.004182488559207542,True
+MSFT,NVDA,Information Technology,Information Technology,0.0041633548516916245,True
+BXP,DOC,Real Estate,Real Estate,0.004117338450862253,True
+VRSK,ROP,Industrials,Information Technology,0.00408065297043381,False
+CL,DUK,Consumer Staples,Utilities,0.004076328517364683,False
+DELL,MU,Information Technology,Information Technology,0.004064448750075508,True
+LEN,RKT,Consumer Discretionary,Financials,0.004021964708926731,False
+PWR,LRCX,Industrials,Information Technology,0.003984183972956546,False
+KMI,XOM,Energy,Energy,0.003974474618746777,True
+KLAC,QCOM,Information Technology,Information Technology,0.003933053371980441,True
+DHR,RVTY,Health Care,Health Care,0.003912708073454739,True
+CDNS,KLAC,Information Technology,Information Technology,0.0038945467216028023,True
+FIX,COHR,Industrials,Information Technology,0.00388352364337525,False
+EXR,UDR,Real Estate,Real Estate,0.0037529235899034777,True
+GS,IBKR,Financials,Financials,0.003696955329003587,True
+CIEN,WDC,Information Technology,Information Technology,0.0036602248067246364,True
+BKR,XOM,Energy,Energy,0.003480020705414377,True
+AEE,DUK,Utilities,Utilities,0.003359480664080403,True
+PGR,TRV,Financials,Financials,0.003356204033333531,True
+BKR,DVN,Energy,Energy,0.0033550967233642107,True
+HAL,OXY,Energy,Energy,0.0032875631609796258,True
+AMAT,KEYS,Information Technology,Information Technology,0.002964441704261085,True
+HRL,MKC,Consumer Staples,Consumer Staples,0.002913287053661615,True
+MET,WFC,Financials,Financials,0.0029096850333418167,True
+NOW,TWLO,Information Technology,Information Technology,0.002908377854598452,True
+VRT,LRCX,Industrials,Information Technology,0.0027405524300160695,False
+EIX,WEC,Utilities,Utilities,0.002714147169785045,True
+APA,OKE,Energy,Energy,0.0026660001791125134,True
+FIX,NRG,Industrials,Utilities,0.002658161310311063,False
+C,COF,Financials,Financials,0.0024372108752212015,True
+BMY,JNJ,Health Care,Health Care,0.0024022746294657784,True
+DELL,MRVL,Information Technology,Information Technology,0.0023907135539828943,True
+BXP,KIM,Real Estate,Real Estate,0.0022493367082122785,True
+HUBB,TT,Industrials,Industrials,0.0021470863933883842,True
+EME,NRG,Industrials,Utilities,0.00207331191251103,False
+O,ATO,Real Estate,Utilities,0.0020666234698603595,False
+ETN,MU,Industrials,Information Technology,0.0020552765960737,False
+EG,TRV,Financials,Financials,0.002027006523593589,True
+EMR,IR,Industrials,Industrials,0.001962090476231707,True
+PWR,LITE,Industrials,Information Technology,0.0017401490470793307,False
+COHR,HPE,Information Technology,Information Technology,0.0016688765564982556,True
+BRO,VRSK,Financials,Industrials,0.0016497482634661045,False
+PEG,SO,Utilities,Utilities,0.0015808666526298816,True
+CIEN,MU,Information Technology,Information Technology,0.0015608000943339658,True
+ETN,WAB,Industrials,Industrials,0.0015417353585490943,True
+ES,NI,Utilities,Utilities,0.0015338944516905353,True
+BRO,CAT,Financials,Industrials,-0.0015302748856301342,False
+KLAC,P,Information Technology,Information Technology,0.0015250639738176237,True
+AJG,WRB,Financials,Financials,0.0015243935508512032,True
+AFL,AIG,Financials,Financials,0.0014004080524502487,True
+HLT,HST,Consumer Discretionary,Real Estate,0.0011636974791410138,False
+PSA,VMRK,Real Estate,Real Estate,0.0011399800614586347,True
+EIX,XEL,Utilities,Utilities,0.0011307945866862875,True
+DTE,EXC,Utilities,Utilities,0.0010624299584915224,True
+PRU,RF,Financials,Financials,0.0009992264258680006,True
+APA,BKR,Energy,Energy,0.00086316097333891,True
+EOG,VLO,Energy,Energy,0.0008279747934094733,True
+ATO,ETR,Utilities,Utilities,0.0008041680512753224,True
+KEYS,LITE,Information Technology,Information Technology,0.0008000525945499261,True
+AWK,FE,Utilities,Utilities,0.0007879532815121811,True
+MRSH,ROP,Financials,Information Technology,0.0006376982761481432,False
+VRT,MU,Industrials,Information Technology,0.000627522295752276,False
+MCO,VRSK,Financials,Industrials,0.0006272426706198575,False
+GIS,KLAC,Consumer Staples,Information Technology,-0.0005637860743026147,False
+KMB,KO,Consumer Staples,Consumer Staples,0.0005636087580968633,True
+CAT,FIX,Industrials,Industrials,0.0004835068384656188,True
+O,CMS,Real Estate,Utilities,0.0004037074567991716,False
+NDAQ,SPGI,Financials,Financials,0.00035749010305132346,True
+FE,WEC,Utilities,Utilities,0.0003239154987666342,True
+BKR,EOG,Energy,Energy,0.00026184063325925965,True
+CRL,TMO,Health Care,Health Care,0.00019821171500451258,True
+BAC,MTB,Financials,Financials,0.00019426079239431434,True
+O,VMRK,Real Estate,Real Estate,0.00019140745459170016,True
+VRT,AMAT,Industrials,Information Technology,0.00013361752510091156,False
+AVGO,LITE,Information Technology,Information Technology,8.344869309853369e-05,True
+OKE,OXY,Energy,Energy,3.257702954226213e-05,True
+AMD,SMCI,Information Technology,Information Technology,3.833437535954586e-07,True

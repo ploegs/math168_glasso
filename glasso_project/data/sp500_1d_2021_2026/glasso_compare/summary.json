@@ -1,0 +1,225 @@
+{
+  "dataset": "sp500_1d_2021_2026",
+  "n": 1214,
+  "p": 492,
+  "density_target": 0.01,
+  "within_sector_share_if_random": 0.11132912754789462,
+  "settings": {
+    "market_in": {
+      "lam": 0.5981,
+      "n_edges": 1202,
+      "density": 0.00995148444356134,
+      "within_sector_share": 0.9367720465890182,
+      "negative_edges": 0,
+      "mean_abs_pcorr_within": 0.05103835852426178,
+      "mean_abs_pcorr_cross": 0.020119016975152382,
+      "isolated_nodes": 151,
+      "largest_component": 207,
+      "n_components_excl_isolated": 41,
+      "top_edges": [
+        [
+          "GOOG",
+          "GOOGL",
+          0.399
+        ],
+        [
+          "FOX",
+          "FOXA",
+          0.39
+        ],
+        [
+          "NWS",
+          "NWSA",
+          0.379
+        ],
+        [
+          "MLM",
+          "VMC",
+          0.307
+        ],
+        [
+          "DOW",
+          "LYB",
+          0.289
+        ],
+        [
+          "MA",
+          "V",
+          0.288
+        ],
+        [
+          "DAL",
+          "UAL",
+          0.287
+        ],
+        [
+          "HLT",
+          "MAR",
+          0.28
+        ],
+        [
+          "NUE",
+          "STLD",
+          0.268
+        ],
+        [
+          "HD",
+          "LOW",
+          0.262
+        ],
+        [
+          "MCO",
+          "SPGI",
+          0.258
+        ],
+        [
+          "EXR",
+          "PSA",
+          0.252
+        ],
+        [
+          "ADP",
+          "PAYX",
+          0.243
+        ],
+        [
+          "RSG",
+          "WM",
+          0.238
+        ],
+        [
+          "MPC",
+          "VLO",
+          0.236
+        ]
+      ]
+    },
+    "market_removed": {
+      "lam": 0.3891,
+      "n_edges": 1209,
+      "density": 0.010009438179921514,
+      "within_sector_share": 0.891645988420182,
+      "negative_edges": 10,
+      "mean_abs_pcorr_within": 0.07207983795414215,
+      "mean_abs_pcorr_cross": 0.02240326302506602,
+      "isolated_nodes": 119,
+      "largest_component": 235,
+      "n_components_excl_isolated": 41,
+      "top_edges": [
+        [
+          "GOOG",
+          "GOOGL",
+          0.604
+        ],
+        [
+          "FOX",
+          "FOXA",
+          0.596
+        ],
+        [
+          "NWS",
+          "NWSA",
+          0.575
+        ],
+        [
+          "DOW",
+          "LYB",
+          0.465
+        ],
+        [
+          "MLM",
+          "VMC",
+          0.447
+        ],
+        [
+          "DAL",
+          "UAL",
+          0.426
+        ],
+        [
+          "RSG",
+          "WM",
+          0.416
+        ],
+        [
+          "NUE",
+          "STLD",
+          0.416
+        ],
+        [
+          "MA",
+          "V",
+          0.41
+        ],
+        [
+          "HLT",
+          "MAR",
+          0.395
+        ],
+        [
+          "HD",
+          "LOW",
+          0.388
+        ],
+        [
+          "EXR",
+          "PSA",
+          0.387
+        ],
+        [
+          "EQT",
+          "EXE",
+          0.374
+        ],
+        [
+          "ADP",
+          "PAYX",
+          0.362
+        ],
+        [
+          "STX",
+          "WDC",
+          0.362
+        ]
+      ]
+    }
+  },
+  "comparison": [
+    {
+      "setting": "market_in",
+      "lam": 0.5981,
+      "edges_team": 1202,
+      "edges_sklearn": 1202,
+      "edge_jaccard": 1.0,
+      "edges_only_team": 0,
+      "edges_only_sklearn": 0,
+      "max_abs_theta_diff": 0.00011922088838386621,
+      "max_abs_partial_corr_diff": 0.00011914099497670888,
+      "objective_team": -479.8773717880897,
+      "objective_sklearn": -479.877371818008,
+      "kkt_team": 2.768915581263798e-07,
+      "kkt_sklearn": 0.00011914621509967471,
+      "seconds_team": 5.285041809082031,
+      "seconds_sklearn": 1.2096891403198242,
+      "isolated_screened_by_alg1": 151
+    },
+    {
+      "setting": "market_removed",
+      "lam": 0.3891,
+      "edges_team": 1209,
+      "edges_sklearn": 1209,
+      "edge_jaccard": 1.0,
+      "edges_only_team": 0,
+      "edges_only_sklearn": 0,
+      "max_abs_theta_diff": 0.003265781890923699,
+      "max_abs_partial_corr_diff": 0.0020167842260180825,
+      "objective_team": -462.456980067867,
+      "objective_sklearn": -462.4569908281612,
+      "kkt_team": 4.675136941134639e-06,
+      "kkt_sklearn": 0.003272961291102605,
+      "seconds_team": 10.42550778388977,
+      "seconds_sklearn": 1.315459966659546,
+      "isolated_screened_by_alg1": 119
+    }
+  ]
+}

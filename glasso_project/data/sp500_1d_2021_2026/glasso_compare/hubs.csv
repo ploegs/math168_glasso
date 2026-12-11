@@ -1,0 +1,31 @@
+setting,ticker,sector,degree
+market_in,PRU,Financials,31
+market_in,AMP,Financials,30
+market_in,BAC,Financials,26
+market_in,LNT,Utilities,25
+market_in,CFG,Financials,24
+market_in,PNC,Financials,24
+market_in,PH,Industrials,23
+market_in,PFG,Financials,23
+market_in,MS,Financials,23
+market_in,AXP,Financials,23
+market_in,LRCX,Information Technology,23
+market_in,WFC,Financials,22
+market_in,DTE,Utilities,22
+market_in,FITB,Financials,22
+market_in,CMS,Utilities,22
+market_removed,ETN,Industrials,32
+market_removed,LRCX,Information Technology,29
+market_removed,DUK,Utilities,28
+market_removed,AMAT,Information Technology,26
+market_removed,LNT,Utilities,25
+market_removed,ED,Utilities,25
+market_removed,WEC,Utilities,25
+market_removed,CMS,Utilities,24
+market_removed,DTE,Utilities,24
+market_removed,KLAC,Information Technology,24
+market_removed,SO,Utilities,23
+market_removed,PPL,Utilities,22
+market_removed,AEE,Utilities,22
+market_removed,AEP,Utilities,22
+market_removed,O,Real Estate,22
